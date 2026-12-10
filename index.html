@@ -1,38 +1,427 @@
 <!doctype html>
+
 <html lang="it">
+
 <head>
+
   <meta charset="utf-8">
+
   <meta name="viewport" content="width=device-width, initial-scale=1">
+
   <meta name="theme-color" content="#111111">
+
   <meta name="description" content="Aurelio & Dennis Familiari — Pavimenti, rivestimenti e ristrutturazioni. Due generazioni, un solo nome.">
+
   <title>Aurelio & Dennis Familiari | Richiedi un preventivo</title>
+
   <style>
-    :root { color-scheme: dark; --bg:#101010; --panel:#191919; --line:#393939; --text:#f4f4f2; --muted:#b7b7b2; --accent:#d1d1cb; }
+
+    :root {
+
+      color-scheme: dark;
+
+      --bg:#101010;
+
+      --panel:#191919;
+
+      --line:#393939;
+
+      --text:#f4f4f2;
+
+      --muted:#b7b7b2;
+
+      --accent:#d1d1cb;
+
+    }
+
     * { box-sizing:border-box; }
-    body { margin:0; min-height:100vh; display:grid; place-items:center; padding:24px; background:radial-gradient(ellipse at top, #292929 0%, var(--bg) 62%); color:var(--text); font-family:Arial, Helvetica, sans-serif; }
-    main { width:min(100%, 520px); text-align:center; padding:38px 28px; border:1px solid var(--line); border-radius:24px; background:linear-gradient(145deg, #1d1d1d, var(--panel)); box-shadow:0 24px 70px #0008; }
-    .logo { width:150px; height:150px; object-fit:contain; border-radius:50%; margin:0 auto 22px; background:#fff; }
-    .monogram { width:116px; height:116px; margin:0 auto 22px; border:1px solid #777; border-radius:50%; display:grid; place-items:center; font-size:32px; letter-spacing:5px; }
-    h1 { margin:0; font-size:clamp(23px, 6vw, 31px); letter-spacing:2px; }
-    .family { margin:7px 0 0; color:var(--accent); letter-spacing:5px; font-size:15px; }
-    .tagline { margin:26px 0 8px; font-size:19px; font-weight:600; }
-    .description { margin:0 auto; max-width:360px; color:var(--muted); line-height:1.6; font-size:14px; }
-    .services { margin:24px 0 28px; color:#deded9; font-size:13px; letter-spacing:.5px; line-height:1.8; }
-    .cta { display:inline-block; width:100%; padding:16px 18px; border-radius:12px; background:#e5e5df; color:#111; text-decoration:none; font-weight:700; letter-spacing:.4px; transition:transform .15s ease, background .15s ease; }
-    .cta:hover { transform:translateY(-2px); background:#fff; }
-    .foot { margin:22px 0 0; color:#92928c; font-size:12px; }
+
+    body {
+
+      margin:0;
+
+      min-height:100vh;
+
+      display:grid;
+
+      place-items:center;
+
+      padding:24px;
+
+      background:radial-gradient(ellipse at top, #292929 0%, var(--bg) 62%);
+
+      color:var(--text);
+
+      font-family:Arial, Helvetica, sans-serif;
+
+    }
+
+    main {
+
+      width:min(100%, 520px);
+
+      text-align:center;
+
+      padding:38px 28px;
+
+      border:1px solid var(--line);
+
+      border-radius:24px;
+
+      background:linear-gradient(145deg, #1d1d1d, var(--panel));
+
+      box-shadow:0 24px 70px #0008;
+
+    }
+
+    .logo {
+
+      width:150px;
+
+      height:150px;
+
+      object-fit:contain;
+
+      border-radius:50%;
+
+      margin:0 auto 22px;
+
+      background:#fff;
+
+    }
+
+    h1 {
+
+      margin:0;
+
+      font-size:clamp(23px, 6vw, 31px);
+
+      letter-spacing:2px;
+
+    }
+
+    .family {
+
+      margin:7px 0 0;
+
+      color:var(--accent);
+
+      letter-spacing:5px;
+
+      font-size:15px;
+
+    }
+
+    .tagline {
+
+      margin:26px 0 8px;
+
+      font-size:19px;
+
+      font-weight:600;
+
+    }
+
+    .description {
+
+      margin:0 auto;
+
+      max-width:360px;
+
+      color:var(--muted);
+
+      line-height:1.6;
+
+      font-size:14px;
+
+    }
+
+    .services {
+
+      margin:24px 0 28px;
+
+      color:#deded9;
+
+      font-size:13px;
+
+      letter-spacing:.5px;
+
+      line-height:1.8;
+
+    }
+
+    .cta {
+
+      display:inline-block;
+
+      width:100%;
+
+      padding:16px 18px;
+
+      border-radius:12px;
+
+      background:#e5e5df;
+
+      color:#111;
+
+      text-decoration:none;
+
+      font-weight:700;
+
+      letter-spacing:.4px;
+
+      transition:transform .15s ease, background .15s ease;
+
+    }
+
+    .cta:hover {
+
+      transform:translateY(-2px);
+
+      background:#fff;
+
+    }
+
+    .contacts {
+
+      margin-top:34px;
+
+      padding-top:25px;
+
+      border-top:1px solid var(--line);
+
+    }
+
+    .contacts h2 {
+
+      margin:0 0 20px;
+
+      font-size:15px;
+
+      letter-spacing:3px;
+
+      color:var(--accent);
+
+    }
+
+    .contact-card {
+
+      padding:17px;
+
+      margin-bottom:13px;
+
+      border:1px solid var(--line);
+
+      border-radius:14px;
+
+      background:#141414;
+
+    }
+
+    .contact-name {
+
+      margin:0 0 15px;
+
+      font-size:17px;
+
+      font-weight:700;
+
+    }
+
+    .contact-number {
+
+      display:block;
+
+      margin-top:5px;
+
+      color:var(--muted);
+
+      font-size:14px;
+
+      font-weight:400;
+
+      letter-spacing:1px;
+
+    }
+
+    .contact-actions {
+
+      display:flex;
+
+      gap:10px;
+
+    }
+
+    .contact-link {
+
+      flex:1;
+
+      padding:11px 8px;
+
+      border:1px solid #555;
+
+      border-radius:9px;
+
+      color:var(--text);
+
+      text-decoration:none;
+
+      font-size:13px;
+
+      font-weight:600;
+
+      transition:background .15s ease;
+
+    }
+
+    .contact-link:hover {
+
+      background:#303030;
+
+    }
+
+    .whatsapp {
+
+      border-color:#647b65;
+
+      color:#c6dfc7;
+
+    }
+
+    .foot {
+
+      margin:22px 0 0;
+
+      color:#92928c;
+
+      font-size:12px;
+
+    }
+
+    @media (max-width:380px) {
+
+      main { padding:30px 18px; }
+
+      .contact-actions { gap:7px; }
+
+      .contact-link { font-size:12px; }
+
+    }
+
   </style>
+
 </head>
+
 <body>
+
   <main>
+
     <img class="logo" src="logo.webp" alt="Aurelio & Dennis Familiari">
+
     <h1>AURELIO &amp; DENNIS</h1>
+
     <p class="family">FAMILIARI</p>
+
     <p class="tagline">Due generazioni, un solo nome.</p>
-    <p class="description">Esperienza e innovazione al servizio dei vostri progetti.</p>
-    <p class="services">PAVIMENTI &nbsp;•&nbsp; RIVESTIMENTI &nbsp;•&nbsp; RISTRUTTURAZIONI</p>
-    <a class="cta" href="mailto:aureliofamiliari10@gmail.com?cc=dennisfamiliari862@gmail.com&subject=Richiesta%20preventivo&body=Salve%2C%20vorrei%20richiedere%20un%20preventivo%20per%20un%20vostro%20lavoro.">RICHIEDI UN PREVENTIVO</a>
-    <p class="foot">Scrivici: ti risponderemo il prima possibile.</p>
+
+    <p class="description">
+
+      Esperienza e innovazione al servizio dei vostri progetti.
+
+    </p>
+
+    <p class="services">
+
+      PAVIMENTI &nbsp;•&nbsp; RIVESTIMENTI &nbsp;•&nbsp; RISTRUTTURAZIONI
+
+    </p>
+
+    <a class="cta"
+
+       href="mailto:aureliofamiliari10@gmail.com?cc=dennisfamiliari862@gmail.com&subject=Richiesta%20preventivo&body=Salve%2C%20vorrei%20richiedere%20un%20preventivo%20per%20un%20vostro%20lavoro.">
+
+      RICHIEDI UN PREVENTIVO
+
+    </a>
+
+    <section class="contacts">
+
+      <h2>CONTATTI DIRETTI</h2>
+
+      <div class="contact-card">
+
+        <p class="contact-name">
+
+          AURELIO FAMILIARI
+
+          <span class="contact-number">344 181 6642</span>
+
+        </p>
+
+        <div class="contact-actions">
+
+          <a class="contact-link" href="tel:+393441816642">
+
+            ☎ CHIAMA
+
+          </a>
+
+          <a class="contact-link whatsapp"
+
+             href="https://wa.me/393441816642"
+
+             target="_blank" rel="noopener noreferrer">
+
+            WHATSAPP
+
+          </a>
+
+        </div>
+
+      </div>
+
+      <div class="contact-card">
+
+        <p class="contact-name">
+
+          DENNIS FAMILIARI
+
+          <span class="contact-number">347 716 6109</span>
+
+        </p>
+
+        <div class="contact-actions">
+
+          <a class="contact-link" href="tel:+393477166109">
+
+            ☎ CHIAMA
+
+          </a>
+
+          <a class="contact-link whatsapp"
+
+             href="https://wa.me/393477166109"
+
+             target="_blank" rel="noopener noreferrer">
+
+            WHATSAPP
+
+          </a>
+
+        </div>
+
+      </div>
+
+    </section>
+
+    <p class="foot">
+
+      Scrivici: ti risponderemo il prima possibile.
+
+    </p>
+
   </main>
+
 </body>
+
 </html>
